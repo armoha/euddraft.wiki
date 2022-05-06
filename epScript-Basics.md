@@ -1,3 +1,6 @@
+Translation of https://cafe.naver.com/edac/book5103106/83509 \
+Original author: [trgk](https://www.github.com/phu54321)
+
 ## [1] What is epScript?
 
 abbreviation of `eudplib Script` -> **epScript**.\
