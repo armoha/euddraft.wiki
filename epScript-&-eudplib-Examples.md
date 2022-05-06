@@ -31,6 +31,8 @@
   https://cafe.naver.com/edac/106117
 - Chat log / Notepad example (StringBuffer.insert)\
   https://cafe.naver.com/edac/106039
+- Realtime subUnit replacement\
+  https://cafe.naver.com/edac/69648
 - `BetterPath.py`: improved unit pathfinding plugin\
   https://cafe.naver.com/edac/103959
 - Callback function example\
