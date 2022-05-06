@@ -20,19 +20,21 @@
 
 ### Armoha's examples
 - `draw.py`: Shape plotting library\
-  https://cafe.naver.com/edac/108162
+  https://cafe.naver.com/edac/108162 \
+  <img src="https://user-images.githubusercontent.com/16814706/167121672-40d17440-65e1-4343-879f-0bdd4bd9781d.png" width="400">
 - Call Image Frame by Unit Rotation\
   https://cafe.naver.com/edac/107185
-- currentAction of Trigger\
-  https://cafe.naver.com/edac/107382
 - Modified CheckMapFileName.py\
   https://cafe.naver.com/edac/110873
 - Train progress bar feedback & Queue/Stack example\
   https://cafe.naver.com/edac/106117
 - Chat log / Notepad example (StringBuffer.insert)\
-  https://cafe.naver.com/edac/106039
+  https://cafe.naver.com/edac/106039 \
+  <img src="https://user-images.githubusercontent.com/16814706/167121791-f35a3033-c4fc-4e44-9e00-50287d615122.png" width="400">
 - Realtime subUnit replacement\
   https://cafe.naver.com/edac/69648
+- Realtime buttonset show/hide\
+  https://cafe.naver.com/edac/83181
 - `BetterPath.py`: improved unit pathfinding plugin\
   https://cafe.naver.com/edac/103959
 - Callback function example\
@@ -43,8 +45,6 @@
   https://cafe.naver.com/edac/97733
 - How to implement Hero Interceptor with different graphic and stats\
   https://cafe.naver.com/edac/97370
-- Realtime buttonset show/hide\
-  https://cafe.naver.com/edac/83181
 - Errorline text concatenating\
   https://cafe.naver.com/edac/82389
 - Detect system date & how to block running map since/from date\
@@ -53,6 +53,8 @@
   https://cafe.naver.com/edac/74614
 - epScript function optimization example\
   https://cafe.naver.com/edac/74269
+- currentAction of Trigger\
+  https://cafe.naver.com/edac/107382
 - Porting Random Dungeon Generator from JavaScript to epScript\
   https://cafe.naver.com/edac/64244
 
