@@ -192,7 +192,7 @@ import a as t;  // import module `a` under name `t`
 ```js
 import player.playerProc as pProc;
 import bulletBase as bBase;
-import unitloopHelper;
+
 /**
  * Unit loop is very, very expensive. Condense all unit-related logic to here
  */
