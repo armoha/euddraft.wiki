@@ -49,7 +49,7 @@
   https://cafe.naver.com/edac/79490
 - `BetterBrain` plugin: no stumbling Dragoon\
   https://cafe.naver.com/edac/74614
-- epSCript function optimization example\
+- epScript function optimization example\
   https://cafe.naver.com/edac/74269
 - Porting Random Dungeon Generator from JavaScript to epScript\
   https://cafe.naver.com/edac/64244
