@@ -202,9 +202,8 @@ function mainUnitLoop() {
     KillUnitAt(All, '(any unit)', 'lclip', Force2);
     KillUnitAt(All, '(any unit)', 'dclip', Force2);
     KillUnitAt(All, '(any unit)', 'rclip', Force2);
-    foreach(ptr, epd : unitloopHelper.EUDLoopUnit2()) {
-        const w1, b0, b1 = dwbreak(dwread_epd(epd + (0x4C / 4)))[[1, 2, 3]];
-        const player, orderID = b0, b1;
+    foreach(ptr, epd : EUDLoopUnit2()) {
+        const player = bread_epd(epd + (0x4C / 4), 0);
         if(player <= $P6) {
             // Player process
             const unitType = dwread_epd(epd + (0x64 / 4));
@@ -214,9 +213,10 @@ function mainUnitLoop() {
             }
         }
         else {
+            const orderID = bread_epd(epd + (0x4C / 4), 1);
             // If halted -> kill it
             if(orderID == 156 || orderID == 160 || orderID == 2 || orderID == 3) {
-                dwwrite_epd(epd + (0x4C / 4), w1 * 65536 + b0);
+                bwrite_epd(epd + (0x4C / 4), 1, 0);
             }
         }
     }
